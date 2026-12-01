@@ -1,0 +1,384 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<tour apprev="20913" start="node6" hassounds="1" appversion="7.1.2">
+  <panorama id="node4">
+    <input width="3000" levelbiashidpi="1.000" levelingpitch="0" levelingroll="0" overlap="1" levelbias="0.400" leveltilesize="510" leveltileurl="tiles/node4/cf_%c/l_%l/c_%x/tile_%y.webp" height="3000">
+      <level width="3000" predecode="0" height="3000" preload="0"/>
+      <level width="1500" predecode="0" height="1500" preload="0"/>
+      <level width="750" predecode="0" height="750" preload="0"/>
+      <level width="375" predecode="1" height="375" preload="1"/>
+      <preview color="0x808080" strip="1"/>
+    </input>
+    <view fovmode="2" pannorth="72.0931">
+      <start tilt="-84.21" projection="4" pan="-92.4" fov="126.58"/>
+      <flyin tilt="-90" projection="9" pan="0" fov="170"/>
+      <min tilt="-90" fovpixel="2" pan="0"/>
+      <max tilt="90" fovfisheye="360" scaletofit="1" fovstereographic="330" pan="360" fov="140"/>
+    </view>
+    <userdata datetime="16/12/2025 11:13" author="" latitude="-12.927807" customnodeid="" comment="" copyright="" nodeid="node4" description="" source="" info="" heading="72.0931" title="Escola" tags="escola" longitude="-46.943249" altitude="763.40"/>
+    <hotspots smoothmovement="0" width="180" wordwrap="1" height="20">
+      <label enabled="1" textcolor="0x000000" width="180" border="1" borderradius="1" background="1" textalpha="1" borderalpha="1" backgroundalpha="1" wordwrap="1" backgroundcolor="0xffffff" height="20" bordercolor="0x000000"/>
+      <polystyle borderalpha="1" handcursor="1" mode="0" backgroundcolor="0x0000ff" backgroundalpha="0.25098" bordercolor="0x0000ff"/>
+      <hotspot id="Point01" url="{node5}" skinid="ht_node" pan="177.429" target="$fwd" description="" tilt="0" title="Escola" distance="73.1579"/>
+    </hotspots>
+    <media>
+      <sound id="Loc_01" url="media/skin_snd_Loc_01.mp3" mode="7" loop="-1" level="1.000" keep="1"/>
+    </media>
+    <transition delay="none" softedge="0" zoomafterinfov="140" zoomout="0" blendcolor="0x000000" zoomoutpause="1" blendtime="1" zoomspeed="2" zoomafteroutfov="40" zoomin="0" zoomfov="40" type="crossdissolve" enabled="1"/>
+    <animation syncanimationwithvideo="0" useinautorotation="0" animsequence="Animation01" clipsrandom="0"/>
+    <control invertcontrol="1" speedwheel="1" sensitivity="8" zoomcentercursor="1" contextfullscreen="1" hideabout="0" contextprojections="0" simulatemass="1" invertwheel="0" dblclickfullscreen="0" lockedkeyboard="0" rubberband="0" lockedkeyboardzoom="0" lockedwheel="0" lockedmouse="0" contextvr="1"/>
+  </panorama>
+  <panorama id="node5">
+    <input width="3000" levelbiashidpi="1.000" levelingpitch="0" levelingroll="0" overlap="1" levelbias="0.400" leveltilesize="510" leveltileurl="tiles/node5/cf_%c/l_%l/c_%x/tile_%y.webp" height="3000">
+      <level width="3000" predecode="0" height="3000" preload="0"/>
+      <level width="1500" predecode="0" height="1500" preload="0"/>
+      <level width="750" predecode="0" height="750" preload="0"/>
+      <level width="375" predecode="1" height="375" preload="1"/>
+      <preview color="0x808080" strip="1"/>
+    </input>
+    <view fovmode="2" pannorth="70.2815">
+      <start tilt="-4.86" projection="4" pan="-3.54" fov="126.58"/>
+      <flyin tilt="-90" projection="9" pan="0" fov="170"/>
+      <min tilt="-90" fovpixel="2" pan="0"/>
+      <max tilt="90" fovfisheye="360" scaletofit="1" fovstereographic="330" pan="360" fov="140"/>
+    </view>
+    <userdata datetime="16/12/2025 11:12" author="" latitude="-12.927981" customnodeid="" comment="" copyright="" nodeid="node5" description="" source="" info="" heading="70.2815" title="Escola" tags="" longitude="-46.943900" altitude="755.30"/>
+    <hotspots smoothmovement="0" width="180" wordwrap="1" height="20">
+      <label enabled="1" textcolor="0x000000" width="180" border="1" borderradius="1" background="1" textalpha="1" borderalpha="1" backgroundalpha="1" wordwrap="1" backgroundcolor="0xffffff" height="20" bordercolor="0x000000"/>
+      <polystyle borderalpha="1" handcursor="1" mode="0" backgroundcolor="0x0000ff" backgroundalpha="0.25098" bordercolor="0x0000ff"/>
+      <hotspot id="Point01" url="{node4}" skinid="ht_node" pan="-4.38323" target="$fwd" description="" tilt="0" title="Escola" distance="73.1579"/>
+    </hotspots>
+    <media>
+      <sound id="Loc_01" url="media/skin_snd_Loc_01.mp3" mode="7" loop="-1" level="1.000" keep="1"/>
+    </media>
+    <transition delay="none" softedge="0" zoomafterinfov="140" zoomout="0" blendcolor="0x000000" zoomoutpause="1" blendtime="1" zoomspeed="2" zoomafteroutfov="40" zoomin="0" zoomfov="40" type="crossdissolve" enabled="1"/>
+    <animation syncanimationwithvideo="0" useinautorotation="0" animsequence="Animation01" clipsrandom="0"/>
+    <control invertcontrol="1" speedwheel="1" sensitivity="8" zoomcentercursor="1" contextfullscreen="1" hideabout="0" contextprojections="0" simulatemass="1" invertwheel="0" dblclickfullscreen="0" lockedkeyboard="0" rubberband="0" lockedkeyboardzoom="0" lockedwheel="0" lockedmouse="0" contextvr="1"/>
+  </panorama>
+  <panorama id="node6">
+    <input width="3000" levelbiashidpi="1.000" levelingpitch="0" levelingroll="0" overlap="1" levelbias="0.400" leveltilesize="510" leveltileurl="tiles/node6/cf_%c/l_%l/c_%x/tile_%y.webp" height="3000">
+      <level width="3000" predecode="0" height="3000" preload="0"/>
+      <level width="1500" predecode="0" height="1500" preload="0"/>
+      <level width="750" predecode="0" height="750" preload="0"/>
+      <level width="375" predecode="1" height="375" preload="1"/>
+      <preview color="0x808080" strip="1"/>
+    </input>
+    <view fovmode="2" pannorth="83.5185">
+      <start tilt="-37.7" projection="4" pan="22.84" fov="158.97"/>
+      <flyin tilt="-90" projection="9" pan="0" fov="170"/>
+      <min tilt="-90" fovpixel="2" pan="0"/>
+      <max tilt="90" fovfisheye="360" scaletofit="1" fovstereographic="330" pan="360" fov="140"/>
+    </view>
+    <userdata datetime="16/12/2025 11:30" author="" latitude="-12.928556" customnodeid="" comment="" copyright="" nodeid="node6" description="" source="" info="" heading="83.5185" title="Estádio" tags="estadio" longitude="-46.949412" altitude="967.55"/>
+    <hotspots smoothmovement="0" width="180" wordwrap="1" height="20">
+      <label enabled="1" textcolor="0x000000" width="180" border="1" borderradius="1" background="1" textalpha="1" borderalpha="1" backgroundalpha="1" wordwrap="1" backgroundcolor="0xffffff" height="20" bordercolor="0x000000"/>
+      <polystyle borderalpha="1" handcursor="1" mode="0" backgroundcolor="0x0000ff" backgroundalpha="0.25098" bordercolor="0x0000ff"/>
+      <hotspot id="Point01" url="{node7}" skinid="ht_node" pan="-0.78" target="-92.0/-84.1/155.4" description="" tilt="-37.98" title="Estádio" distance="100.505"/>
+    </hotspots>
+    <media>
+      <sound id="Loc_01" url="media/skin_snd_Loc_01.mp3" mode="7" loop="-1" level="1.000" keep="1"/>
+    </media>
+    <transition delay="none" softedge="0" zoomafterinfov="140" zoomout="0" blendcolor="0x000000" zoomoutpause="1" blendtime="1" zoomspeed="2" zoomafteroutfov="40" zoomin="0" zoomfov="40" type="crossdissolve" enabled="1"/>
+    <animation syncanimationwithvideo="0" useinautorotation="0" animsequence="Animation01" clipsrandom="0"/>
+    <control invertcontrol="1" speedwheel="1" sensitivity="8" zoomcentercursor="1" contextfullscreen="1" hideabout="0" contextprojections="0" simulatemass="1" invertwheel="0" dblclickfullscreen="0" lockedkeyboard="0" rubberband="0" lockedkeyboardzoom="0" lockedwheel="0" lockedmouse="0" contextvr="1"/>
+  </panorama>
+  <panorama id="node7">
+    <input width="3000" levelbiashidpi="1.000" levelingpitch="0" levelingroll="0" overlap="1" levelbias="0.400" leveltilesize="510" leveltileurl="tiles/node7/cf_%c/l_%l/c_%x/tile_%y.webp" height="3000">
+      <level width="3000" predecode="0" height="3000" preload="0"/>
+      <level width="1500" predecode="0" height="1500" preload="0"/>
+      <level width="750" predecode="0" height="750" preload="0"/>
+      <level width="375" predecode="1" height="375" preload="1"/>
+      <preview color="0x808080" strip="1"/>
+    </input>
+    <view fovmode="2" pannorth="0">
+      <start tilt="-84.1" projection="4" pan="-92" fov="155.4"/>
+      <flyin tilt="-90" projection="9" pan="0" fov="170"/>
+      <min tilt="-90" fovpixel="2" pan="0"/>
+      <max tilt="90" fovfisheye="360" scaletofit="1" fovstereographic="330" pan="360" fov="140"/>
+    </view>
+    <userdata datetime="16/12/2025 11:35" author="" latitude="-12.928479" customnodeid="" comment="" copyright="" nodeid="node7" description="" source="" info="" heading="0" title="Estádio" tags="" longitude="-46.948488" altitude="844.25"/>
+    <hotspots smoothmovement="0" width="180" wordwrap="1" height="20">
+      <label enabled="1" textcolor="0x000000" width="180" border="1" borderradius="1" background="1" textalpha="1" borderalpha="1" backgroundalpha="1" wordwrap="1" backgroundcolor="0xffffff" height="20" bordercolor="0x000000"/>
+      <polystyle borderalpha="1" handcursor="1" mode="0" backgroundcolor="0x0000ff" backgroundalpha="0.25098" bordercolor="0x0000ff"/>
+      <hotspot id="Point01" url="{node6}" skinid="ht_node" pan="84.6971" target="$fwd" description="" tilt="26.53" title="Estádio" distance="100.505"/>
+    </hotspots>
+    <media>
+      <sound id="Loc_01" url="media/skin_snd_Loc_01.mp3" mode="7" loop="-1" level="1.000" keep="1"/>
+    </media>
+    <transition delay="none" softedge="0" zoomafterinfov="140" zoomout="0" blendcolor="0x000000" zoomoutpause="1" blendtime="1" zoomspeed="2" zoomafteroutfov="40" zoomin="0" zoomfov="40" type="crossdissolve" enabled="1"/>
+    <animation syncanimationwithvideo="0" useinautorotation="0" animsequence="Animation01" clipsrandom="0"/>
+    <control invertcontrol="1" speedwheel="1" sensitivity="8" zoomcentercursor="1" contextfullscreen="1" hideabout="0" contextprojections="0" simulatemass="1" invertwheel="0" dblclickfullscreen="0" lockedkeyboard="0" rubberband="0" lockedkeyboardzoom="0" lockedwheel="0" lockedmouse="0" contextvr="1"/>
+  </panorama>
+  <panorama id="node1">
+    <input width="3000" levelbiashidpi="1.000" levelingpitch="0" levelingroll="0" overlap="1" levelbias="0.400" leveltilesize="510" leveltileurl="tiles/node1/cf_%c/l_%l/c_%x/tile_%y.webp" height="3000">
+      <level width="3000" predecode="0" height="3000" preload="0"/>
+      <level width="1500" predecode="0" height="1500" preload="0"/>
+      <level width="750" predecode="0" height="750" preload="0"/>
+      <level width="375" predecode="1" height="375" preload="1"/>
+      <preview color="0x808080" strip="1"/>
+    </input>
+    <view fovmode="2" pannorth="0">
+      <start tilt="-61.98" projection="4" pan="177.84" fov="126.58"/>
+      <flyin tilt="-90" projection="9" pan="0" fov="170"/>
+      <min tilt="-90" fovpixel="2" pan="0"/>
+      <max tilt="90" fovfisheye="360" scaletofit="1" fovstereographic="330" pan="360" fov="140"/>
+    </view>
+    <userdata datetime="16/12/2025 12:09" author="" latitude="-12.940578" customnodeid="" comment="" copyright="" nodeid="node1" description="" source="" info="" heading="0" title="Acadamia da Saúde" tags="" longitude="-46.934594" altitude="806.65"/>
+    <hotspots smoothmovement="0" width="180" wordwrap="1" height="20">
+      <label enabled="1" textcolor="0x000000" width="180" border="1" borderradius="1" background="1" textalpha="1" borderalpha="1" backgroundalpha="1" wordwrap="1" backgroundcolor="0xffffff" height="20" bordercolor="0x000000"/>
+      <polystyle borderalpha="1" handcursor="1" mode="0" backgroundcolor="0x0000ff" backgroundalpha="0.25098" bordercolor="0x0000ff"/>
+    </hotspots>
+    <media>
+      <sound id="Loc_01" url="media/skin_snd_Loc_01.mp3" mode="7" loop="-1" level="1.000" keep="1"/>
+    </media>
+    <transition delay="none" softedge="0" zoomafterinfov="140" zoomout="0" blendcolor="0x000000" zoomoutpause="1" blendtime="1" zoomspeed="2" zoomafteroutfov="40" zoomin="0" zoomfov="40" type="crossdissolve" enabled="1"/>
+    <animation syncanimationwithvideo="0" useinautorotation="0" animsequence="Animation01" clipsrandom="0"/>
+    <control invertcontrol="1" speedwheel="1" sensitivity="8" zoomcentercursor="1" contextfullscreen="1" hideabout="0" contextprojections="0" simulatemass="1" invertwheel="0" dblclickfullscreen="0" lockedkeyboard="0" rubberband="0" lockedkeyboardzoom="0" lockedwheel="0" lockedmouse="0" contextvr="1"/>
+  </panorama>
+  <panorama id="node3">
+    <input width="3000" levelbiashidpi="1.000" levelingpitch="0" levelingroll="0" overlap="1" levelbias="0.400" leveltilesize="510" leveltileurl="tiles/node3/cf_%c/l_%l/c_%x/tile_%y.webp" height="3000">
+      <level width="3000" predecode="0" height="3000" preload="0"/>
+      <level width="1500" predecode="0" height="1500" preload="0"/>
+      <level width="750" predecode="0" height="750" preload="0"/>
+      <level width="375" predecode="1" height="375" preload="1"/>
+      <preview color="0x808080" strip="1"/>
+    </input>
+    <view fovmode="2" pannorth="-43.1309">
+      <start tilt="-25.06" projection="4" pan="-4.4" fov="49.53"/>
+      <flyin tilt="-90" projection="9" pan="0" fov="170"/>
+      <min tilt="-90" fovpixel="2" pan="0"/>
+      <max tilt="90" fovfisheye="360" scaletofit="1" fovstereographic="330" pan="360" fov="140"/>
+    </view>
+    <userdata datetime="16/12/2025 12:06" author="" latitude="-12.942294" customnodeid="" comment="" copyright="" nodeid="node3" description="" source="" info="" heading="-43.1309" title="Cristo" tags="" longitude="-46.932535" altitude="1011.05"/>
+    <hotspots smoothmovement="0" width="180" wordwrap="1" height="20">
+      <label enabled="1" textcolor="0x000000" width="180" border="1" borderradius="1" background="1" textalpha="1" borderalpha="1" backgroundalpha="1" wordwrap="1" backgroundcolor="0xffffff" height="20" bordercolor="0x000000"/>
+      <polystyle borderalpha="1" handcursor="1" mode="0" backgroundcolor="0x0000ff" backgroundalpha="0.25098" bordercolor="0x0000ff"/>
+      <hotspot id="Point01" url="{node2}" skinid="ht_node" pan="-2.88" target="-2.3/-20.0/100.0" description="" tilt="-16.48" title="Cristo" distance="494.755"/>
+    </hotspots>
+    <media>
+      <sound id="Loc_01" url="media/skin_snd_Loc_01.mp3" mode="7" loop="-1" level="1.000" keep="1"/>
+    </media>
+    <transition delay="none" softedge="0" zoomafterinfov="140" zoomout="0" blendcolor="0x000000" zoomoutpause="1" blendtime="1" zoomspeed="2" zoomafteroutfov="40" zoomin="0" zoomfov="40" type="crossdissolve" enabled="1"/>
+    <animation syncanimationwithvideo="0" useinautorotation="0" animsequence="Animation01" clipsrandom="0"/>
+    <control invertcontrol="1" speedwheel="1" sensitivity="8" zoomcentercursor="1" contextfullscreen="1" hideabout="0" contextprojections="0" simulatemass="1" invertwheel="0" dblclickfullscreen="0" lockedkeyboard="0" rubberband="0" lockedkeyboardzoom="0" lockedwheel="0" lockedmouse="0" contextvr="1"/>
+  </panorama>
+  <panorama id="node2">
+    <input width="3000" levelbiashidpi="1.000" levelingpitch="0" levelingroll="0" overlap="1" levelbias="0.400" leveltilesize="510" leveltileurl="tiles/node2/cf_%c/l_%l/c_%x/tile_%y.webp" height="3000">
+      <level width="3000" predecode="0" height="3000" preload="0"/>
+      <level width="1500" predecode="0" height="1500" preload="0"/>
+      <level width="750" predecode="0" height="750" preload="0"/>
+      <level width="375" predecode="1" height="375" preload="1"/>
+      <preview color="0x808080" strip="1"/>
+    </input>
+    <view fovmode="2" pannorth="148.401">
+      <start tilt="-25.77" projection="4" pan="11.41" fov="126.03"/>
+      <flyin tilt="-90" projection="9" pan="0" fov="170"/>
+      <min tilt="-90" fovpixel="2" pan="0"/>
+      <max tilt="90" fovfisheye="360" scaletofit="1" fovstereographic="330" pan="360" fov="140"/>
+    </view>
+    <userdata datetime="16/12/2025 11:56" author="" latitude="-12.938868" customnodeid="" comment="" copyright="" nodeid="node2" description="" source="" info="" heading="148.401" title="Cristo" tags="" longitude="-46.935448" altitude="795.31"/>
+    <hotspots smoothmovement="0" width="180" wordwrap="1" height="20">
+      <label enabled="1" textcolor="0x000000" width="180" border="1" borderradius="1" background="1" textalpha="1" borderalpha="1" backgroundalpha="1" wordwrap="1" backgroundcolor="0xffffff" height="20" bordercolor="0x000000"/>
+      <polystyle borderalpha="1" handcursor="1" mode="0" backgroundcolor="0x0000ff" backgroundalpha="0.25098" bordercolor="0x0000ff"/>
+      <hotspot id="Point01" url="{node3}" skinid="ht_node" pan="8.04814" target="$fwd" description="" tilt="0" title="Cristo" distance="494.755"/>
+    </hotspots>
+    <media>
+      <sound id="Loc_01" url="media/skin_snd_Loc_01.mp3" mode="7" loop="-1" level="1.000" keep="1"/>
+    </media>
+    <transition delay="none" softedge="0" zoomafterinfov="140" zoomout="0" blendcolor="0x000000" zoomoutpause="1" blendtime="1" zoomspeed="2" zoomafteroutfov="40" zoomin="0" zoomfov="40" type="crossdissolve" enabled="1"/>
+    <animation syncanimationwithvideo="0" useinautorotation="0" animsequence="Animation01" clipsrandom="0"/>
+    <control invertcontrol="1" speedwheel="1" sensitivity="8" zoomcentercursor="1" contextfullscreen="1" hideabout="0" contextprojections="0" simulatemass="1" invertwheel="0" dblclickfullscreen="0" lockedkeyboard="0" rubberband="0" lockedkeyboardzoom="0" lockedwheel="0" lockedmouse="0" contextvr="1"/>
+  </panorama>
+  <panorama id="node8">
+    <input width="3000" levelbiashidpi="1.000" levelingpitch="0" levelingroll="0" overlap="1" levelbias="0.400" leveltilesize="510" leveltileurl="tiles/node8/cf_%c/l_%l/c_%x/tile_%y.webp" height="3000">
+      <level width="3000" predecode="0" height="3000" preload="0"/>
+      <level width="1500" predecode="0" height="1500" preload="0"/>
+      <level width="750" predecode="0" height="750" preload="0"/>
+      <level width="375" predecode="1" height="375" preload="1"/>
+      <preview color="0x808080" strip="1"/>
+    </input>
+    <view fovmode="2" pannorth="90.5594">
+      <start tilt="-50.94" projection="4" pan="-4.76" fov="126.03"/>
+      <flyin tilt="-90" projection="9" pan="0" fov="170"/>
+      <min tilt="-90" fovpixel="2" pan="0"/>
+      <max tilt="90" fovfisheye="360" scaletofit="1" fovstereographic="330" pan="360" fov="140"/>
+    </view>
+    <userdata datetime="27/11/2025 10:39" author="" latitude="-12.932052" customnodeid="" comment="" copyright="" nodeid="node8" description="" source="" info="" heading="90.5594" title="Praça Matriz" tags="praca_matriz" longitude="-46.937851" altitude="772.04"/>
+    <hotspots smoothmovement="0" width="180" wordwrap="1" height="20">
+      <label enabled="1" textcolor="0x000000" width="180" border="1" borderradius="1" background="1" textalpha="1" borderalpha="1" backgroundalpha="1" wordwrap="1" backgroundcolor="0xffffff" height="20" bordercolor="0x000000"/>
+      <polystyle borderalpha="1" handcursor="1" mode="0" backgroundcolor="0x0000ff" backgroundalpha="0.25098" bordercolor="0x0000ff"/>
+      <hotspot id="Point01" url="{node12}" skinid="ht_node" pan="1.26981" target="$fwd" description="" tilt="0" title="IMG_20251217_090009_00_479.insp" distance="74.5187"/>
+    </hotspots>
+    <media>
+      <sound id="Loc_01" url="media/skin_snd_Loc_01.mp3" mode="7" loop="-1" level="1.000" keep="1"/>
+    </media>
+    <transition delay="none" softedge="0" zoomafterinfov="140" zoomout="0" blendcolor="0x000000" zoomoutpause="1" blendtime="1" zoomspeed="2" zoomafteroutfov="40" zoomin="0" zoomfov="40" type="crossdissolve" enabled="1"/>
+    <animation syncanimationwithvideo="0" useinautorotation="0" animsequence="Animation01" clipsrandom="0"/>
+    <control invertcontrol="1" speedwheel="1" sensitivity="8" zoomcentercursor="1" contextfullscreen="1" hideabout="0" contextprojections="0" simulatemass="1" invertwheel="0" dblclickfullscreen="0" lockedkeyboard="0" rubberband="0" lockedkeyboardzoom="0" lockedwheel="0" lockedmouse="0" contextvr="1"/>
+  </panorama>
+  <panorama id="node12">
+    <input width="1520" levelbiashidpi="1.000" levelingpitch="0" levelingroll="0" overlap="1" levelbias="0.400" leveltilesize="510" leveltileurl="tiles/node12/cf_%c/l_%l/c_%x/tile_%y.webp" height="1520">
+      <level width="1520" predecode="0" height="1520" preload="0"/>
+      <level width="760" predecode="0" height="760" preload="0"/>
+      <level width="380" predecode="1" height="380" preload="1"/>
+      <preview color="0x808080" strip="1"/>
+    </input>
+    <view fovmode="2" pannorth="85.9393">
+      <start tilt="0" projection="4" pan="0" fov="100"/>
+      <flyin tilt="-90" projection="9" pan="0" fov="170"/>
+      <min tilt="-90" fovpixel="2" pan="0"/>
+      <max tilt="90" fovfisheye="360" scaletofit="1" fovstereographic="330" pan="360" fov="140"/>
+    </view>
+    <userdata datetime="17/12/2025 09:00" author="" latitude="-12.93204369" customnodeid="" comment="" copyright="" nodeid="node12" description="" source="" info="" heading="85.9393" title="IMG_20251217_090009_00_479.insp" tags="NovasPanormicas" longitude="-46.93716345" altitude="676.40"/>
+    <hotspots smoothmovement="0" width="180" wordwrap="1" height="20">
+      <label enabled="1" textcolor="0x000000" width="180" border="1" borderradius="1" background="1" textalpha="1" borderalpha="1" backgroundalpha="1" wordwrap="1" backgroundcolor="0xffffff" height="20" bordercolor="0x000000"/>
+      <polystyle borderalpha="1" handcursor="1" mode="0" backgroundcolor="0x0000ff" backgroundalpha="0.25098" bordercolor="0x0000ff"/>
+      <hotspot id="Point01" url="{node8}" skinid="ht_node" pan="176.65" target="$fwd" description="" tilt="0" title="Praça Matriz" distance="74.5187"/>
+      <hotspot id="Point02" url="{node14}" skinid="ht_node" pan="-0.768078" target="$fwd" description="" tilt="0" title="IMG_20251217_085808_00_476.insp" distance="22.7865"/>
+    </hotspots>
+    <media>
+      <sound id="Loc_01" url="media/skin_snd_Loc_01.mp3" mode="7" loop="-1" level="1.000" keep="1"/>
+    </media>
+    <transition delay="none" softedge="0" zoomafterinfov="140" zoomout="0" blendcolor="0x000000" zoomoutpause="1" blendtime="1" zoomspeed="2" zoomafteroutfov="40" zoomin="0" zoomfov="40" type="crossdissolve" enabled="1"/>
+    <animation syncanimationwithvideo="0" useinautorotation="0" animsequence="Animation01" clipsrandom="0"/>
+    <control invertcontrol="1" speedwheel="1" sensitivity="8" zoomcentercursor="1" contextfullscreen="1" hideabout="0" contextprojections="0" simulatemass="1" invertwheel="0" dblclickfullscreen="0" lockedkeyboard="0" rubberband="0" lockedkeyboardzoom="0" lockedwheel="0" lockedmouse="0" contextvr="1"/>
+  </panorama>
+  <panorama id="node13">
+    <input width="1520" levelbiashidpi="1.000" levelingpitch="0" levelingroll="0" overlap="1" levelbias="0.400" leveltilesize="510" leveltileurl="tiles/node13/cf_%c/l_%l/c_%x/tile_%y.webp" height="1520">
+      <level width="1520" predecode="0" height="1520" preload="0"/>
+      <level width="760" predecode="0" height="760" preload="0"/>
+      <level width="380" predecode="1" height="380" preload="1"/>
+      <preview color="0x808080" strip="1"/>
+    </input>
+    <view fovmode="2" pannorth="0">
+      <start tilt="0" projection="4" pan="0" fov="100"/>
+      <flyin tilt="-90" projection="9" pan="0" fov="170"/>
+      <min tilt="-90" fovpixel="2" pan="0"/>
+      <max tilt="90" fovfisheye="360" scaletofit="1" fovstereographic="330" pan="360" fov="140"/>
+    </view>
+    <userdata datetime="17/12/2025 08:56" author="" latitude="-12.93202538" customnodeid="" comment="" copyright="" nodeid="node13" description="" source="" info="" heading="0" title="IMG_20251217_085606_00_473.insp" tags="NovasPanormicas" longitude="-46.93684342" altitude="691.60"/>
+    <hotspots smoothmovement="0" width="180" wordwrap="1" height="20">
+      <label enabled="1" textcolor="0x000000" width="180" border="1" borderradius="1" background="1" textalpha="1" borderalpha="1" backgroundalpha="1" wordwrap="1" backgroundcolor="0xffffff" height="20" bordercolor="0x000000"/>
+      <polystyle borderalpha="1" handcursor="1" mode="0" backgroundcolor="0x0000ff" backgroundalpha="0.25098" bordercolor="0x0000ff"/>
+      <hotspot id="Point01" url="{node14}" skinid="ht_node" pan="93.487" target="$fwd" description="" tilt="0" title="IMG_20251217_085808_00_476.insp" distance="11.9563"/>
+    </hotspots>
+    <media>
+      <sound id="Loc_01" url="media/skin_snd_Loc_01.mp3" mode="7" loop="-1" level="1.000" keep="1"/>
+    </media>
+    <transition delay="none" softedge="0" zoomafterinfov="140" zoomout="0" blendcolor="0x000000" zoomoutpause="1" blendtime="1" zoomspeed="2" zoomafteroutfov="40" zoomin="0" zoomfov="40" type="crossdissolve" enabled="1"/>
+    <animation syncanimationwithvideo="0" useinautorotation="0" animsequence="Animation01" clipsrandom="0"/>
+    <control invertcontrol="1" speedwheel="1" sensitivity="8" zoomcentercursor="1" contextfullscreen="1" hideabout="0" contextprojections="0" simulatemass="1" invertwheel="0" dblclickfullscreen="0" lockedkeyboard="0" rubberband="0" lockedkeyboardzoom="0" lockedwheel="0" lockedmouse="0" contextvr="1"/>
+  </panorama>
+  <panorama id="node14">
+    <input width="1520" levelbiashidpi="1.000" levelingpitch="0" levelingroll="0" overlap="1" levelbias="0.400" leveltilesize="510" leveltileurl="tiles/node14/cf_%c/l_%l/c_%x/tile_%y.webp" height="1520">
+      <level width="1520" predecode="0" height="1520" preload="0"/>
+      <level width="760" predecode="0" height="760" preload="0"/>
+      <level width="380" predecode="1" height="380" preload="1"/>
+      <preview color="0x808080" strip="1"/>
+    </input>
+    <view fovmode="2" pannorth="81.8428">
+      <start tilt="0" projection="4" pan="0" fov="100"/>
+      <flyin tilt="-90" projection="9" pan="0" fov="170"/>
+      <min tilt="-90" fovpixel="2" pan="0"/>
+      <max tilt="90" fovfisheye="360" scaletofit="1" fovstereographic="330" pan="360" fov="140"/>
+    </view>
+    <userdata datetime="17/12/2025 08:58" author="" latitude="-12.93203192" customnodeid="" comment="" copyright="" nodeid="node14" description="" source="" info="" heading="81.8428" title="IMG_20251217_085808_00_476.insp" tags="NovasPanormicas" longitude="-46.93695354" altitude="681.20"/>
+    <hotspots smoothmovement="0" width="180" wordwrap="1" height="20">
+      <label enabled="1" textcolor="0x000000" width="180" border="1" borderradius="1" background="1" textalpha="1" borderalpha="1" backgroundalpha="1" wordwrap="1" backgroundcolor="0xffffff" height="20" bordercolor="0x000000"/>
+      <polystyle borderalpha="1" handcursor="1" mode="0" backgroundcolor="0x0000ff" backgroundalpha="0.25098" bordercolor="0x0000ff"/>
+      <hotspot id="Point01" url="{node13}" skinid="ht_node" pan="-4.67019" target="-5.6/-1.9/126.6" description="" tilt="0" title="IMG_20251217_085606_00_473.insp" distance="11.9563"/>
+      <hotspot id="Point02" url="{node12}" skinid="ht_node" pan="175.135" target="$fwd" description="" tilt="0" title="IMG_20251217_090009_00_479.insp" distance="22.7865"/>
+    </hotspots>
+    <media>
+      <sound id="Loc_01" url="media/skin_snd_Loc_01.mp3" mode="7" loop="-1" level="1.000" keep="1"/>
+    </media>
+    <transition delay="none" softedge="0" zoomafterinfov="140" zoomout="0" blendcolor="0x000000" zoomoutpause="1" blendtime="1" zoomspeed="2" zoomafteroutfov="40" zoomin="0" zoomfov="40" type="crossdissolve" enabled="1"/>
+    <animation syncanimationwithvideo="0" useinautorotation="0" animsequence="Animation01" clipsrandom="0"/>
+    <control invertcontrol="1" speedwheel="1" sensitivity="8" zoomcentercursor="1" contextfullscreen="1" hideabout="0" contextprojections="0" simulatemass="1" invertwheel="0" dblclickfullscreen="0" lockedkeyboard="0" rubberband="0" lockedkeyboardzoom="0" lockedwheel="0" lockedmouse="0" contextvr="1"/>
+  </panorama>
+  <panorama id="node9">
+    <input width="3000" levelbiashidpi="1.000" levelingpitch="0" levelingroll="0" overlap="1" levelbias="0.400" leveltilesize="510" leveltileurl="tiles/node9/cf_%c/l_%l/c_%x/tile_%y.webp" height="3000">
+      <level width="3000" predecode="0" height="3000" preload="0"/>
+      <level width="1500" predecode="0" height="1500" preload="0"/>
+      <level width="750" predecode="0" height="750" preload="0"/>
+      <level width="375" predecode="1" height="375" preload="1"/>
+      <preview color="0x808080" strip="1"/>
+    </input>
+    <view fovmode="2" pannorth="71.7431">
+      <start tilt="-27.66" projection="4" pan="7.55" fov="84.79"/>
+      <flyin tilt="-90" projection="9" pan="0" fov="170"/>
+      <min tilt="-90" fovpixel="2" pan="0"/>
+      <max tilt="90" fovfisheye="360" scaletofit="1" fovstereographic="330" pan="360" fov="140"/>
+    </view>
+    <userdata datetime="27/11/2025 10:42" author="" latitude="-12.933028" customnodeid="" comment="" copyright="" nodeid="node9" description="" source="" info="" heading="71.7431" title="Praça do Coreto" tags="" longitude="-46.936969" altitude="769.34"/>
+    <hotspots smoothmovement="0" width="180" wordwrap="1" height="20">
+      <label enabled="1" textcolor="0x000000" width="180" border="1" borderradius="1" background="1" textalpha="1" borderalpha="1" backgroundalpha="1" wordwrap="1" backgroundcolor="0xffffff" height="20" bordercolor="0x000000"/>
+      <polystyle borderalpha="1" handcursor="1" mode="0" backgroundcolor="0x0000ff" backgroundalpha="0.25098" bordercolor="0x0000ff"/>
+      <hotspot id="Point01" url="{node10}" skinid="ht_node" pan="-11.48" target="13.2/-8.0/100.0" description="" tilt="-24.88" title="Praça do Coreto" distance="49.4338"/>
+    </hotspots>
+    <media>
+      <sound id="Loc_01" url="media/skin_snd_Loc_01.mp3" mode="7" loop="-1" level="1.000" keep="1"/>
+    </media>
+    <transition delay="none" softedge="0" zoomafterinfov="140" zoomout="0" blendcolor="0x000000" zoomoutpause="1" blendtime="1" zoomspeed="2" zoomafteroutfov="40" zoomin="0" zoomfov="40" type="crossdissolve" enabled="1"/>
+    <animation syncanimationwithvideo="0" useinautorotation="0" animsequence="Animation01" clipsrandom="0"/>
+    <control invertcontrol="1" speedwheel="1" sensitivity="8" zoomcentercursor="1" contextfullscreen="1" hideabout="0" contextprojections="0" simulatemass="1" invertwheel="0" dblclickfullscreen="0" lockedkeyboard="0" rubberband="0" lockedkeyboardzoom="0" lockedwheel="0" lockedmouse="0" contextvr="1"/>
+  </panorama>
+  <panorama id="node10">
+    <input width="3000" levelbiashidpi="1.000" levelingpitch="0" levelingroll="0" overlap="1" levelbias="0.400" leveltilesize="510" leveltileurl="tiles/node10/cf_%c/l_%l/c_%x/tile_%y.webp" height="3000">
+      <level width="3000" predecode="0" height="3000" preload="0"/>
+      <level width="1500" predecode="0" height="1500" preload="0"/>
+      <level width="750" predecode="0" height="750" preload="0"/>
+      <level width="375" predecode="1" height="375" preload="1"/>
+      <preview color="0x808080" strip="1"/>
+    </input>
+    <view fovmode="2" pannorth="64.6314">
+      <start tilt="0" projection="4" pan="0" fov="100"/>
+      <flyin tilt="-90" projection="9" pan="0" fov="170"/>
+      <min tilt="-90" fovpixel="2" pan="0"/>
+      <max tilt="90" fovfisheye="360" scaletofit="1" fovstereographic="330" pan="360" fov="140"/>
+    </view>
+    <userdata datetime="16/12/2025 17:24" author="" latitude="-12.933017" customnodeid="" comment="" copyright="" nodeid="node10" description="" source="" info="" heading="64.6314" title="Praça do Coreto" tags="" longitude="-46.936513" altitude="796.93"/>
+    <hotspots smoothmovement="0" width="180" wordwrap="1" height="20">
+      <label enabled="1" textcolor="0x000000" width="180" border="1" borderradius="1" background="1" textalpha="1" borderalpha="1" backgroundalpha="1" wordwrap="1" backgroundcolor="0xffffff" height="20" bordercolor="0x000000"/>
+      <polystyle borderalpha="1" handcursor="1" mode="0" backgroundcolor="0x0000ff" backgroundalpha="0.25098" bordercolor="0x0000ff"/>
+      <hotspot id="Point01" url="{node9}" skinid="ht_node" pan="156.049" target="$fwd" description="" tilt="0" title="Praça do Coreto" distance="49.4338"/>
+    </hotspots>
+    <media>
+      <sound id="Loc_01" url="media/skin_snd_Loc_01.mp3" mode="7" loop="-1" level="1.000" keep="1"/>
+    </media>
+    <transition delay="none" softedge="0" zoomafterinfov="140" zoomout="0" blendcolor="0x000000" zoomoutpause="1" blendtime="1" zoomspeed="2" zoomafteroutfov="40" zoomin="0" zoomfov="40" type="crossdissolve" enabled="1"/>
+    <animation syncanimationwithvideo="0" useinautorotation="0" animsequence="Animation01" clipsrandom="0"/>
+    <control invertcontrol="1" speedwheel="1" sensitivity="8" zoomcentercursor="1" contextfullscreen="1" hideabout="0" contextprojections="0" simulatemass="1" invertwheel="0" dblclickfullscreen="0" lockedkeyboard="0" rubberband="0" lockedkeyboardzoom="0" lockedwheel="0" lockedmouse="0" contextvr="1"/>
+  </panorama>
+  <panorama id="node11">
+    <input width="3000" levelbiashidpi="1.000" levelingpitch="0" levelingroll="0" overlap="1" levelbias="0.400" leveltilesize="510" leveltileurl="tiles/node11/cf_%c/l_%l/c_%x/tile_%y.webp" height="3000">
+      <level width="3000" predecode="0" height="3000" preload="0"/>
+      <level width="1500" predecode="0" height="1500" preload="0"/>
+      <level width="750" predecode="0" height="750" preload="0"/>
+      <level width="375" predecode="1" height="375" preload="1"/>
+      <preview color="0x808080" strip="1"/>
+    </input>
+    <view fovmode="2" pannorth="0">
+      <start tilt="-6.61" projection="4" pan="3.52" fov="126.03"/>
+      <flyin tilt="-90" projection="9" pan="0" fov="170"/>
+      <min tilt="-90" fovpixel="2" pan="0"/>
+      <max tilt="90" fovfisheye="360" scaletofit="1" fovstereographic="330" pan="360" fov="140"/>
+    </view>
+    <userdata datetime="16/12/2025 10:20" author="" latitude="-12.920983" customnodeid="" comment="" copyright="" nodeid="node11" description="" source="" info="" heading="0" title="Restaurante Comunitário" tags="restaurante" longitude="-46.954020" altitude="782.43"/>
+    <hotspots smoothmovement="0" width="180" wordwrap="1" height="20">
+      <label enabled="1" textcolor="0x000000" width="180" border="1" borderradius="1" background="1" textalpha="1" borderalpha="1" backgroundalpha="1" wordwrap="1" backgroundcolor="0xffffff" height="20" bordercolor="0x000000"/>
+      <polystyle borderalpha="1" handcursor="1" mode="0" backgroundcolor="0x0000ff" backgroundalpha="0.25098" bordercolor="0x0000ff"/>
+    </hotspots>
+    <media>
+      <sound id="Loc_01" url="media/skin_snd_Loc_01.mp3" mode="7" loop="-1" level="1.000" keep="1"/>
+    </media>
+    <transition delay="none" softedge="0" zoomafterinfov="140" zoomout="0" blendcolor="0x000000" zoomoutpause="1" blendtime="1" zoomspeed="2" zoomafteroutfov="40" zoomin="0" zoomfov="40" type="crossdissolve" enabled="1"/>
+    <animation syncanimationwithvideo="0" useinautorotation="0" animsequence="Animation01" clipsrandom="0"/>
+    <control invertcontrol="1" speedwheel="1" sensitivity="8" zoomcentercursor="1" contextfullscreen="1" hideabout="0" contextprojections="0" simulatemass="1" invertwheel="0" dblclickfullscreen="0" lockedkeyboard="0" rubberband="0" lockedkeyboardzoom="0" lockedwheel="0" lockedmouse="0" contextvr="1"/>
+  </panorama>
+  <masternode>
+    <userdata description="" author="" comment="" title="" tags="" copyright=""/>
+    <animationsequences>
+      <sequence title="Animation01"/>
+    </animationsequences>
+  </masternode>
+</tour>
